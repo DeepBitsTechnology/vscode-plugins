@@ -10,13 +10,14 @@
     "email": "support@deepbits.com",
     "url": "https://deepbits.com"
   },
-  "homepage": "https://deepbits.com",
+  "homepage": "https://github.com/DeepBitsTechnology/vscode-plugins/tree/main/drbinary-mcp#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/deepbits/drbinary-mcp.git"
+    "url": "https://github.com/DeepBitsTechnology/vscode-plugins.git",
+    "directory": "drbinary-mcp"
   },
   "bugs": {
-    "url": "https://github.com/deepbits/drbinary-mcp/issues",
+    "url": "https://github.com/DeepBitsTechnology/vscode-plugins/issues",
     "email": "support@deepbits.com"
   },
   "icon": "icon.png",
