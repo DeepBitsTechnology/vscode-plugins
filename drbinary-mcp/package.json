@@ -1,0 +1,64 @@
+{
+  "name": "drbinary-mcp",
+  "displayName": "DrBinary MCP",
+  "description": "Adds the DrBinary (Deepbits) security MCP server to VS Code for malware analysis, binary reverse engineering, and threat detection.",
+  "version": "0.1.0",
+  "publisher": "deepbits",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Deepbits Technology Inc.",
+    "email": "support@deepbits.com",
+    "url": "https://deepbits.com"
+  },
+  "homepage": "https://deepbits.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/deepbits/drbinary-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/deepbits/drbinary-mcp/issues",
+    "email": "support@deepbits.com"
+  },
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.102.0"
+  },
+  "categories": [
+    "AI",
+    "Chat"
+  ],
+  "keywords": [
+    "mcp",
+    "model context protocol",
+    "security",
+    "malware-analysis",
+    "binary-analysis",
+    "deepbits",
+    "drbinary"
+  ],
+  "main": "./dist/extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "mcpServerDefinitionProviders": [
+      {
+        "id": "drbinary.mcpServer",
+        "label": "DrBinary"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run package",
+    "compile": "node esbuild.js",
+    "watch": "node esbuild.js --watch",
+    "package": "node esbuild.js --production",
+    "check-types": "tsc --noEmit",
+    "vsce:package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/vscode": "^1.102.0",
+    "@vscode/vsce": "^3.2.0",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.0"
+  }
+}
