@@ -11,8 +11,17 @@ DrBinary is a cybersecurity assistant for **malware analysis, binary reverse eng
 ## Installation
 
 1. Install this extension.
-2. Open Copilot Chat in **Agent** mode (or the MCP servers view) — the **DrBinary** server appears automatically.
-3. On first use you'll be prompted to sign in. VS Code opens your browser to authenticate with Deepbits and securely stores the token for you.
+2. The **DrBinary** server is registered automatically, but VS Code does **not** sign you in on install — MCP servers start on demand.
+
+### Starting the server (and signing in)
+
+The OAuth sign-in only happens the first time the server is **started**. To start it explicitly:
+
+1. Open the Command Palette (`Cmd/Ctrl+Shift+P`) and run **MCP: List Servers**.
+2. Select **DrBinary** and choose **Start Server**.
+3. Your browser opens to authenticate with Deepbits. VS Code securely stores the token (and refreshes it) for you.
+
+Alternatively, open Copilot Chat in **Agent** mode and use a DrBinary tool — VS Code starts the server and triggers sign-in automatically the first time its tools are needed.
 
 ## How it works
 

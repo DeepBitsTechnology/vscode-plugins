@@ -2,6 +2,13 @@
 
 All notable changes to the DrBinary MCP extension are documented here.
 
+## [0.1.1] - 2026-06-17
+
+### Changed
+
+- README: document that MCP servers start on demand and explain how to start the
+  DrBinary server (and trigger sign-in) via **MCP: List Servers**.
+
 ## [0.1.0] - 2026-06-17
 
 ### Added
