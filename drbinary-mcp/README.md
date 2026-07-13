@@ -4,6 +4,8 @@ Adds the **DrBinary** ([Deepbits](https://deepbits.com)) security MCP server to 
 
 DrBinary is a cybersecurity assistant for **malware analysis, binary reverse engineering, threat detection, and CVE research**. Once installed, its tools become available to GitHub Copilot Chat (agent mode) and any other VS Code feature that consumes [Model Context Protocol](https://modelcontextprotocol.io) servers.
 
+The DrBinary MCP provides **DeepDiff**, our binary diffing product for matching related functions across binaries. See how it performs in our [DeepDiff vs. BinDiff benchmark](https://drbinary.ai/blog/DeepDiffVsBinDiffBenchmark).
+
 ## Requirements
 
 - **VS Code 1.102 or newer** (the MCP server-definition API is stable from this version).
