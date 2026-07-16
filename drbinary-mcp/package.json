@@ -2,7 +2,7 @@
   "name": "drbinary-mcp",
   "displayName": "DrBinary MCP",
   "description": "Adds the DrBinary (Deepbits) security MCP server to VS Code for malware analysis, binary reverse engineering, and threat detection.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "publisher": "deepbits",
   "license": "Apache-2.0",
   "author": {

@@ -2,6 +2,13 @@
 
 All notable changes to the DrBinary MCP extension are documented here.
 
+## [0.1.2] - 2026-07-12
+
+### Changed
+
+- README: highlight the DeepDiff binary-diffing product and link to the DeepDiff
+  vs. BinDiff benchmark.
+
 ## [0.1.1] - 2026-06-17
 
 ### Changed
