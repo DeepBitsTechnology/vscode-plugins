@@ -2,6 +2,14 @@
 
 All notable changes to the DrBinary MCP extension are documented here.
 
+## [0.1.3] - 2026-07-18
+
+### Changed
+
+- Expanded Marketplace keywords to cover reverse engineering, binary diffing
+  (DeepDiff), decompiler/disassembler, Ghidra, sandbox, static/dynamic analysis,
+  threat detection, CVE, and firmware for better discoverability.
+
 ## [0.1.2] - 2026-07-12
 
 ### Changed
